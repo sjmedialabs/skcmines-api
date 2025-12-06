@@ -1,0 +1,30 @@
+const mongoose=require('mongoose');
+const NewProductPageSchema=new mongoose.Schema({
+    isNewProductPage:Boolean,
+    bannerSection:{
+        title:String,
+        description:String,
+        backgroundImageUrl:String
+    },
+    sectionOne:{
+        title:String,
+        description:String,
+        imageUrl:String
+    },
+    sectionTwo:{
+        title:String,
+        description:String,
+        subProducts:[
+            {
+                subProductTitle:String,
+                subProductdescription:String,
+                subProductImageUrl:String
+            }  
+        ]
+    },
+    sectionThree:{
+        videoThumbnail:String,
+        videoUrl:String
+    }
+})
+module.exports=mongoose.model("NewProductPage",NewProductPageSchema);
