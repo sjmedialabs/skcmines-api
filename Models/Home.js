@@ -36,5 +36,19 @@ const HomePageSchema=new mongoose.Schema({
         linkText:String,
         backGroundImageUrl:String
     },
+    certificationsSection: {
+        bannerTitle: String,
+        bannerSubTitle: String,
+        bannerBackgroundImage: String,
+        title: String,
+        subTitle: String,
+        certificates: [
+            {
+                title: String,
+                subTitle: String,
+                image: String
+            }
+        ]
+    }
 })
 module.exports=new mongoose.model("HomePage",HomePageSchema);
